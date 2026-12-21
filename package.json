@@ -1,0 +1,18 @@
+{
+  "name": "jba-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "test": "node --test"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/public-sans": "^5.3.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
