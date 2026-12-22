@@ -1,0 +1,11 @@
+// Cloudflare settings for the business website.
+// The site is plain files (Next.js builds them into "out"), so Cloudflare just serves that folder.
+{
+  "name": "jba-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    // Unknown addresses show the site's own "page not found" page.
+    "not_found_handling": "404-page"
+  }
+}
