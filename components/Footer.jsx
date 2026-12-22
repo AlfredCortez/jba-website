@@ -23,6 +23,7 @@ export default function Footer() {
           </p>
           <a href={site.phoneLink}>{site.phone}</a>
           <a href={`mailto:${site.email}`}>{site.email}</a>
+          <a href={site.portalUrl}>Customer login</a>
         </div>
         <div>
           <b>Buildings</b>

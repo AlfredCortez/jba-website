@@ -46,7 +46,10 @@ export default function RootLayout({ children }) {
         <div className="top-bar">
           <div className="container">
             <a href={site.phoneLink}>Call {site.phone}</a>
-            <span>Proudly serving the Carolinas, Georgia, Tennessee and Virginia</span>
+            <div className="top-links">
+              <span>Proudly serving the Carolinas, Georgia, Tennessee and Virginia</span>
+              <a className="portal-link" href={site.portalUrl}>Customer login</a>
+            </div>
           </div>
         </div>
         <Header />

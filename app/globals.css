@@ -256,7 +256,6 @@ svg {
 .main-menu .button {
   margin-left: 8px;
   padding-inline: 20px;
-  white-space: nowrap;
 }
 .dropdown {
   position: relative;
@@ -1020,5 +1019,20 @@ dialog .button-row {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Customer login link in the top bar */
+.top-bar .top-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.top-bar .portal-link {
+  font-weight: 600;
+}
+@media (max-width: 620px) {
+  .top-bar .top-links span {
+    display: none;
   }
 }
