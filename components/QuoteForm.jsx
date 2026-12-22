@@ -117,6 +117,9 @@ export function QuoteForm({ title, full = false, startBuilding, startProject = "
       )}
       {/* Hidden rather than removed, so "Edit" brings back what was typed. */}
       <form className="quote-form" onSubmit={handleSubmit} hidden={status === "review"}>
+        {/* Spam trap: hidden from people, but bots fill in every box. Web3Forms rejects
+            any request where this is checked. */}
+        <input type="checkbox" name="botcheck" className="bot-trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
         {title && <h2>{title}</h2>}
         <Field name="name" autoComplete="name" />
         <Field name="company" autoComplete="organization" optional />

@@ -1036,3 +1036,11 @@ dialog .button-row {
     display: none;
   }
 }
+
+/* Spam trap in the quote form: kept off screen, not display:none, so bots still see it */
+.bot-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+}
