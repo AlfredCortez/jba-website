@@ -6,8 +6,8 @@ export const site = {
   phone: "1-888-280-4331",
   phoneLink: "tel:+18882804331",
   email: "info@jbaventures.app",
-  // The customer job portal. Change this one line when it moves to portal.jbaventures.app.
-  portalUrl: "https://jba-portal.vercel.app",
+  // The customer job portal.
+  portalUrl: "https://portal.jbaventures.app",
   description:
     "Aluminum canopies and fabric awnings for apartments, warehouses, business parks and homes within 150 miles of Charlotte, NC.",
 };
