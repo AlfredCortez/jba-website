@@ -127,7 +127,6 @@ export default function HomePage() {
 
       <section className="tinted section">
         <div className="container two-columns">
-          <ScenePreview />
           <div className="stack">
             <h2>Preview it on your type of building</h2>
             <p className="lead">
@@ -138,6 +137,7 @@ export default function HomePage() {
               Design yours
             </Link>
           </div>
+          <ScenePreview />
         </div>
       </section>
 
@@ -150,7 +150,6 @@ export default function HomePage() {
 
       <section className="blue section">
         <div className="container two-columns">
-          <ServiceMap />
           <div className="stack">
             <h2>If you're within 150 miles of Charlotte, we can come to you</h2>
             <p className="lead">
@@ -161,6 +160,7 @@ export default function HomePage() {
               See the service area
             </Link>
           </div>
+          <ServiceMap />
         </div>
         <StatesServed />
       </section>

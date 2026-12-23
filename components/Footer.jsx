@@ -42,7 +42,7 @@ export default function Footer() {
             </Link>
           ))}
         </div>
-        <div className="copyright">© 2026 {site.name}</div>
+        <div className="copyright">© 2026 {site.name} · A portfolio project by Alfred Cortez, not a real business</div>
       </div>
     </footer>
   );

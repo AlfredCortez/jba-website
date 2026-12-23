@@ -35,8 +35,7 @@ export default function ProjectsPage() {
           <h2>Multi-opening projects</h2>
           <div className="stack">
             <p className="lead">
-              We take on jobs with many openings. On one large industrial park building, we covered every
-              side.
+              Whether you need just the front or all 10 sides, we&apos;ve got you covered.
             </p>
             <Link className="button" href="/quote">
               Tell us about your property

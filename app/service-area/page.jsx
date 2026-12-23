@@ -19,7 +19,6 @@ export default function ServiceAreaPage() {
       />
       <section className="section">
         <div className="container two-columns align-top">
-          <ServiceMap />
           <div className="stack">
             <h2>Cities in range</h2>
             <ul className="city-list">
@@ -34,6 +33,7 @@ export default function ServiceAreaPage() {
               Approximate straight-line miles from Charlotte. We serve the towns in between, too.
             </p>
           </div>
+          <ServiceMap />
         </div>
         <StatesServed />
       </section>

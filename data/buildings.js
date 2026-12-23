@@ -80,7 +80,7 @@ export const buildings = [
     },
     card: {
       title: "Industrial business parks",
-      text: "Break areas and suite entrances. We've covered every side of a large industrial park building.",
+      text: "Break areas, suite entrances and covers for every side of a large building.",
       photo: {
         file: "break2",
         alt: "White aluminum roof with black posts along an industrial building",

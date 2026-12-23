@@ -1044,3 +1044,35 @@ dialog .button-row {
   width: 1px;
   height: 1px;
 }
+
+/* ---------- Style pass: Dec 22 ---------- */
+/* Keep the header button on one line */
+.main-menu .button {
+  white-space: nowrap;
+}
+/* Even right edges: card descriptions and the footer blurb */
+.building-cards p,
+.site-footer .container > div:first-child p {
+  text-align: justify;
+  hyphens: auto;
+}
+/* Red brand stripe, like the portal's login page */
+.site-header {
+  border-bottom: 4px solid var(--red);
+}
+.page-header {
+  border-bottom: 4px solid var(--red);
+}
+.site-footer {
+  border-top: 4px solid var(--red);
+}
+/* A short red bar under section headings */
+.section h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 14px;
+  background: var(--red);
+  border-radius: 2px;
+}
