@@ -1,8 +1,12 @@
 # JBA Ventures website
 
-Marketing site for an awning and canopy company in Charlotte, NC, with an interactive design tool that draws a canopy on a building as you choose it.
+**Live site:** https://jbaventures.app
 
-Built with Next.js (App Router), React and plain CSS. Every page is prebuilt as HTML, so it can be hosted for free on any static host.
+Marketing website for a canopy and awning company in Charlotte, NC, with an interactive design tool that draws a canopy on a building as you choose it.
+
+> A portfolio project by Alfred Cortez, not a real business. Built with help from Claude, an AI assistant. I set the requirements and design direction, supplied the job photos, set up the hosting, domain and email, and tested each page.
+
+Built with Next.js (App Router), React and plain CSS. Every page is prebuilt as plain HTML and hosted on Cloudflare.
 
 ## Highlights
 
@@ -25,7 +29,11 @@ npm run build   # writes the finished site to /out
 
 ## Quote form
 
-Copy `.env.example` to `.env.local` and add a free access key from web3forms.com. Without a key, the form writes out the request for the visitor to email.
+The form sends requests through Web3Forms. Its access key is set as the `NEXT_PUBLIC_WEB3FORMS_KEY` build variable in Cloudflare (or in `.env.local` when running locally). Without a key, the form writes out the request for the visitor to email. A hidden spam trap filters out bots.
+
+## Hosting
+
+Cloudflare Workers serves the `out` folder (`wrangler.jsonc`), rebuilding on every push to `main`. The customer portal is a separate project: [jba-portal](https://github.com/AlfredCortez/jba-portal), live at https://portal.jbaventures.app
 
 ## Folders
 
